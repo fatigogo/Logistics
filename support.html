@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support - Logistics</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+  <!-- Sidebar -->
+  <aside class="w-64 bg-blue-700 text-white p-6">
+    <h2 class="text-2xl font-bold mb-6">Logistics</h2>
+    <nav class="space-y-4">
+      <a href="shipments.html" class="block hover:bg-blue-600 px-3 py-2 rounded">📦 My Shipments</a>
+      <a href="invoices.html" class="block hover:bg-blue-600 px-3 py-2 rounded">💳 Invoices</a>
+      <a href="support.html" class="block bg-blue-600 px-3 py-2 rounded">🛠 Support</a>
+      <a href="profile.html" class="block hover:bg-blue-600 px-3 py-2 rounded">👤 Profile</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 p-8">
+    <h1 class="text-2xl font-bold mb-6">Support</h1>
+
+    <form class="bg-white p-6 rounded shadow mb-6">
+      <label class="block mb-2 font-semibold">Subject</label>
+      <input type="text" class="w-full border p-2 rounded mb-4" placeholder="Enter subject">
+      
+      <label class="block mb-2 font-semibold">Message</label>
+      <textarea class="w-full border p-2 rounded mb-4" rows="4" placeholder="Describe your issue..."></textarea>
+      
+      <button class="bg-blue-600 text-white px-4 py-2 rounded">Submit Ticket</button>
+    </form>
+
+    <h2 class="text-xl font-semibold mb-4">My Tickets</h2>
+    <table class="w-full bg-white shadow rounded-lg overflow-hidden">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="p-3 text-left">Ticket ID</th>
+          <th class="p-3 text-left">Subject</th>
+          <th class="p-3 text-left">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b">
+          <td class="p-3">T-1001</td>
+          <td class="p-3">Delayed Shipment</td>
+          <td class="p-3 text-yellow-600 font-semibold">Open</td>
+        </tr>
+        <tr class="border-b">
+          <td class="p-3">T-1002</td>
+          <td class="p-3">Invoice Error</td>
+          <td class="p-3 text-green-600 font-semibold">Resolved</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</div>
+
+</body>
+</html>

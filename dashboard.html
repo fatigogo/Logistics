@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Dashboard - Logistics</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <div class="flex min-h-screen">
+    <!-- Sidebar -->
+    <aside class="w-64 bg-blue-700 text-white p-6">
+      <h2 class="text-2xl font-bold mb-6">Logistics</h2>
+      <nav class="space-y-4">
+        <a href="shipments.html" class="block hover:bg-blue-600 px-3 py-2 rounded">📦 My Shipments</a>
+        <a href="invoice.html" class="block hover:bg-blue-600 px-3 py-2 rounded">💳 Invoices</a>
+        <a href="support.html" class="block hover:bg-blue-600 px-3 py-2 rounded">🛠 Support</a>
+        <a href="profile.html" class="block hover:bg-blue-600 px-3 py-2 rounded">👤 Profile</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-8">
+      <h1 class="text-2xl font-bold mb-6">My Shipments</h1>
+      <table class="w-full bg-white shadow rounded-lg overflow-hidden">
+        <thead class="bg-gray-200">
+          <tr>
+            <th class="p-3 text-left">Tracking ID</th>
+            <th class="p-3 text-left">Destination</th>
+            <th class="p-3 text-left">Status</th>
+            <th class="p-3 text-left">ETA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b">
+            <td class="p-3">123456789</td>
+            <td class="p-3">Lagos</td>
+            <td class="p-3 text-green-600 font-semibold">Delivered</td>
+            <td class="p-3">10 Feb 2025</td>
+          </tr>
+          <tr class="border-b">
+            <td class="p-3">987654321</td>
+            <td class="p-3">Abuja</td>
+            <td class="p-3 text-yellow-600 font-semibold">In Transit</td>
+            <td class="p-3">14 Feb 2025</td>
+          </tr>
+          <tr class="border-b">
+            <td class="p-3">123456789</td>
+            <td class="p-3">PortHarcourt</td>
+            <td class="p-3 text-yellow-600 font-semibold">In Transit</td>
+            <td class="p-3">20 Feb 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+
+</body>
+</html>

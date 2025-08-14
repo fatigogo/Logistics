@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invoices - Logistics</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+  <!-- Sidebar -->
+  <aside class="w-64 bg-blue-700 text-white p-6">
+    <h2 class="text-2xl font-bold mb-6">Logistics</h2>
+    <nav class="space-y-4">
+      <a href="shipments.html" class="block hover:bg-blue-600 px-3 py-2 rounded">📦 My Shipments</a>
+      <a href="invoices.html" class="block bg-blue-600 px-3 py-2 rounded">💳 Invoices</a>
+      <a href="support.html" class="block hover:bg-blue-600 px-3 py-2 rounded">🛠 Support</a>
+      <a href="profile.html" class="block hover:bg-blue-600 px-3 py-2 rounded">👤 Profile</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 p-8">
+    <h1 class="text-2xl font-bold mb-6">Invoices</h1>
+    <table class="w-full bg-white shadow rounded-lg overflow-hidden">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="p-3 text-left">Invoice #</th>
+          <th class="p-3 text-left">Date</th>
+          <th class="p-3 text-left">Amount</th>
+          <th class="p-3 text-left">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b">
+          <td class="p-3">INV-001</td>
+          <td class="p-3">08 Feb 2025</td>
+          <td class="p-3">₦50,000</td>
+          <td class="p-3 text-green-600 font-semibold">Paid</td>
+        </tr>
+        <tr class="border-b">
+          <td class="p-3">INV-002</td>
+          <td class="p-3">09 Feb 2025</td>
+          <td class="p-3">₦20,000</td>
+          <td class="p-3 text-red-600 font-semibold">Unpaid</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</div>
+
+</body>
+</html>
